@@ -1,12 +1,40 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📧 Bulk Mail Frontend (React)
 
-Currently, two official plugins are available:
+A sleek and responsive React frontend for managing and sending bulk emails.
+This UI integrates with the backend API to make bulk emailing simple, fast, and user-friendly.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Features
 
-## Expanding the ESLint configuration
+🎨 Modern UI with React + Tailwind CSS (or your styling choice)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📂 Excel Upload (XLSX) → Import recipient lists with one click
+
+✉️ Email Composer → Write subject & body directly in the dashboard
+
+🔄 Dynamic Placeholders → Personalize emails using uploaded data
+
+📊 Real-Time Status → Track delivery success/failure instantly
+
+⚡ Axios API Integration → Smooth communication with backend
+
+🛠️ Tech Stack
+
+Frontend: React, Axios, Tailwind CSS / CSS Modules
+
+File Handling: XLSX (Excel parsing)
+
+📊 Workflow
+
+Upload an Excel file with email addresses.
+
+Compose subject & message (use placeholders like {name}).
+
+Connect with backend API to send emails in bulk.
+
+View delivery reports in real time.
+
+State Management: React Hooks / Context API
+
+Deployment Ready: Works with Netlify, Vercel, or any static host
